@@ -1,8 +1,10 @@
-# carb-grub-theme
+<h1 align="center">carb-grub-theme</h1>
 
-一套基于四种 [Catppuccin](https://github.com/catppuccin) 口味配色的 GRUB2 启动菜单主题：Latte、Frappé、Macchiato 与 Mocha。
+<p align="center">
+  <a href="../README.md">English</a> | <strong>简体中文</strong>
+</p>
 
-[English](../README.md) | 简体中文
+<p align="center">一套基于四种 <a href="https://github.com/catppuccin">Catppuccin</a> 口味配色的 GRUB2 启动菜单主题：Latte、Frappé、Macchiato 与 Mocha。</p>
 
 本项目**基于 [catppuccin/grub](https://github.com/catppuccin/grub) 修改而来**。原始主题的设计、布局与配色的所有版权归 Catppuccin GRUB 主题的作者及贡献者所有。
 

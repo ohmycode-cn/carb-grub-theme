@@ -1,8 +1,10 @@
-# carb-grub-theme
+<h1 align="center">carb-grub-theme</h1>
 
-A set of GRUB2 boot menu themes in the four [Catppuccin](https://github.com/catppuccin) flavours: Latte, Frappé, Macchiato and Mocha.
+<p align="center">
+  <strong>English</strong> | <a href="doc/README_ZH_CN.md">简体中文</a>
+</p>
 
-English | [简体中文](doc/README_ZH_CN.md)
+<p align="center">A set of GRUB2 boot menu themes in the four <a href="https://github.com/catppuccin">Catppuccin</a> flavours: Latte, Frappé, Macchiato and Mocha.</p>
 
 This project is **derived from [catppuccin/grub](https://github.com/catppuccin/grub)**. All credit for the original theme design, layout and colours goes to the Catppuccin GRUB theme authors and contributors.
 
