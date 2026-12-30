@@ -1,0 +1,7 @@
+.mimocode/
+.opencode/
+.vscode/
+.cache/
+.caches/
+.old/*
+.author.ini
